@@ -1,0 +1,21 @@
+method,rank,Position,Primary Keyword,label
+BM25,1,Senior Python Developer,Python,1
+BM25,2,Senior Python Developer,Python,1
+BM25,3,Node-Red Developer,JavaScript,0
+BM25,4,Full Stack Developer (React.js+ Python/Java),JavaScript,0
+BM25,5,Senior Python Developer,Python,1
+BM25,6,Performance Analyst,QA,0
+BM25,7,Full-Stack developer (React.JS+Node.JS+PHP),JavaScript,0
+BM25,8,App DevOps Engineer,DevOps,0
+BM25,9,Middle/Senior .NET Developer for Microsoft,.NET,1
+BM25,10,Backend Developer (needs Junior / Middle / Senior),Node.js,1
+Sentence-BERT,1,QA Engineer,QA,0
+Sentence-BERT,2,Java Developer,Java,2
+Sentence-BERT,3,Senior Java Developer,Java,2
+Sentence-BERT,4,Strong Junior DevOps,DevOps,0
+Sentence-BERT,5,Middle /Senior Java Engineer with SQL Services Experience,Java,2
+Sentence-BERT,6,Java Developer,Java,2
+Sentence-BERT,7,GoLand Developer,Golang,1
+Sentence-BERT,8,DevOps,DevOps,0
+Sentence-BERT,9,Ruby on Rails developer for Cobot,Ruby,1
+Sentence-BERT,10,Middle/Senior Java Developer (Java/Big Data Unit),Java,2

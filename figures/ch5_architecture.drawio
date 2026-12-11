@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Страница-1" id="R-rKB--iC1Bkww2NomcL">
-    <mxGraphModel dx="1143" dy="628" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1653" dy="907" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -80,7 +80,7 @@
             <mxPoint x="480" y="695" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="1zvUnzb1OskzXHtCe7Ph-11" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;perimeter=cloudPerimeter;fillColor=#fa6800;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#FFFFFF);strokeWidth=3;" value="&lt;font face=&quot;Tahoma&quot;&gt;&lt;b&gt;Gemini 3.5 Flash Lite&lt;br&gt;(API key&amp;nbsp; from .env)&lt;/b&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="1zvUnzb1OskzXHtCe7Ph-11" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;perimeter=cloudPerimeter;fillColor=#fa6800;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#FFFFFF);strokeWidth=3;" value="&lt;font face=&quot;Tahoma&quot;&gt;&lt;b&gt;&amp;nbsp;Gemini 3.6 Flash&lt;/b&gt;&lt;br&gt;&lt;b&gt;(API key&amp;nbsp; from .env)&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="110" width="200" x="290" y="640" as="geometry" />
         </mxCell>
         <mxCell id="1zvUnzb1OskzXHtCe7Ph-32" edge="1" parent="1" source="1zvUnzb1OskzXHtCe7Ph-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="1zvUnzb1OskzXHtCe7Ph-8">
@@ -124,7 +124,7 @@
         <mxCell id="1zvUnzb1OskzXHtCe7Ph-40" edge="1" parent="1" source="1zvUnzb1OskzXHtCe7Ph-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.98;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" target="1zvUnzb1OskzXHtCe7Ph-21">
           <mxGeometry relative="1" x="0.5785" as="geometry" />
         </mxCell>
-        <mxCell id="1zvUnzb1OskzXHtCe7Ph-19" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;perimeter=cloudPerimeter;fillColor=#fa6800;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#FFFFFF);strokeWidth=3;" value="&lt;font face=&quot;Tahoma&quot;&gt;&lt;b&gt;Gemini 3.5 Flash Lite&lt;/b&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="1zvUnzb1OskzXHtCe7Ph-19" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;perimeter=cloudPerimeter;fillColor=#fa6800;fontColor=light-dark(#000000,#000000);strokeColor=light-dark(#000000,#FFFFFF);strokeWidth=3;" value="&lt;font face=&quot;Tahoma&quot;&gt;&lt;b&gt;&amp;nbsp;Gemini 3.6 Flash&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="90" width="245" x="300" y="960" as="geometry" />
         </mxCell>
         <mxCell id="1zvUnzb1OskzXHtCe7Ph-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#1BA1E2,#20A7D9);strokeColor=light-dark(#006EAF,#FFFFFF);strokeWidth=3;fontColor=#ffffff;fontFamily=Tahoma;fontStyle=1" value="Precision@10, nDCG@10" vertex="1">
@@ -159,7 +159,7 @@
             <mxPoint x="300" y="1005" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="1zvUnzb1OskzXHtCe7Ph-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;strokeWidth=3;fillColor=none;strokeColor=light-dark(#000000,#999999);" value="" vertex="1">
+        <mxCell id="1zvUnzb1OskzXHtCe7Ph-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;strokeWidth=3;fillColor=none;strokeColor=light-dark(#000000,#999999);" value="&amp;nbsp;" vertex="1">
           <mxGeometry height="270" width="790" x="20" y="510" as="geometry" />
         </mxCell>
         <mxCell id="1zvUnzb1OskzXHtCe7Ph-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font face=&quot;Tahoma&quot; style=&quot;font-size: 19px;&quot;&gt;&lt;b style=&quot;&quot;&gt;2. User request&lt;/b&gt;&lt;/font&gt;" vertex="1">

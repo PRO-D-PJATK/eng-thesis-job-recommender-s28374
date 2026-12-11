@@ -1,0 +1,9 @@
+role_family,BM25,Sentence-BERT,CVs
+Backend,0.533,0.562,13
+Data / ML,0.706,0.615,13
+DevOps,0.759,0.894,13
+Frontend / JavaScript,0.797,0.905,13
+GameDev,0.616,0.512,12
+Mobile,0.733,0.784,12
+QA,0.758,0.749,12
+Security,0.639,0.598,12
