@@ -1,0 +1,601 @@
+id,role_family,Primary Keyword,split
+917429f2-b596-52a2-9e8d-23c445b03536,Backend,Java,validation
+c0758e6c-ab1a-592a-a3b9-25ab03cc4bbb,Backend,.NET,validation
+c0992ec4-5e33-5626-aa4f-a9ca30d52920,Backend,Python,validation
+e264b698-ae9b-590c-adac-8f4addcedd6f,Backend,.NET,validation
+d9e07307-7484-5892-aa8e-af8665a533c1,Backend,C++,validation
+00845757-4b95-5487-a660-f0d15addbca8,Backend,Java,validation
+b21f820a-1f13-5b16-806c-fb24d2bbd26c,Backend,Python,validation
+120725a1-4697-510e-8308-8dbaa0aa9719,Backend,Java,validation
+d918a9b7-b856-5cce-a591-84b760e4a3d9,Backend,PHP,validation
+fc8ff923-797a-5a2d-be72-73d7be9dd245,Backend,Node.js,validation
+5cdb2dc1-7948-5364-9062-e87c06d90971,Backend,Java,validation
+1a63359f-b767-523c-9b9e-369cf5592bd3,Backend,Python,validation
+c7a849cd-7880-5803-9c07-0d52d5657ef1,Backend,Java,validation
+4eee0c74-78f0-5e92-9c44-adf7b86847d9,Backend,.NET,test
+fdf3f712-b096-5463-a604-ead099061aa6,Backend,.NET,test
+3c0c9f2b-63a3-5ffb-8cd8-44ffa33c248c,Backend,.NET,test
+059a4acd-06ab-5a37-89b6-12de76815f5f,Backend,C++,test
+ef0e779b-9e39-57a9-b651-89521ef9bf76,Backend,Python,test
+6550d691-1791-5cc8-a58f-ab24f015b0a2,Backend,Java,test
+58147c4f-5ec8-506c-8aac-060ec7dad90b,Backend,Java,test
+f90bd38e-d343-5b1a-b25c-52a372aa02db,Backend,.NET,test
+7f51c54a-abe3-51e5-baf6-2339216c7fae,Backend,Ruby,test
+6ae4842c-9c99-5006-b6dc-e60b6a2d33e5,Backend,Java,test
+d2d97d0b-ed04-5ce9-ac16-6c3b1af5a591,Backend,.NET,test
+bad5712b-5739-523a-99c6-6bdb346c14b7,Backend,.NET,test
+136af721-6599-52a2-bfb1-123286ae4bf7,Backend,Node.js,test
+90a952fb-9aa5-506c-b911-53c948056253,Backend,.NET,test
+cbf11ff4-9f3b-5f11-89ca-602455c7a19f,Backend,.NET,test
+ef15f08d-a1fa-5bc9-afd8-32e557ce85a6,Backend,Python,test
+a3f13d21-e0a8-5d0f-a56d-21c4cd956256,Backend,Ruby,test
+9de81d19-c584-5ab7-9fc6-e9cc55e9f97f,Backend,C++,test
+9ebc06cd-5d81-5825-bf6f-27acd21bf528,Backend,Python,test
+9a70d949-ccb7-5f83-9b3b-90bd3b43b87f,Backend,.NET,test
+bafe7a1c-1ce7-5249-aba7-6783f0c70014,Backend,Java,test
+5eeb4303-302d-5465-a10a-c150e127b482,Backend,Node.js,test
+5b2b7d82-46f5-5d34-ab96-3803d58c9e93,Backend,Java,test
+1ff4f7b2-25c8-5763-8be6-e49a4338ab96,Backend,Java,test
+dac214a6-decc-5964-8b2a-6d7001dbd248,Backend,Python,test
+ac0c9648-614f-5938-ab7b-b90f2f50a174,Backend,PHP,test
+4312eb41-6371-5541-bc34-4b649441b21c,Backend,Python,test
+0a77da7d-4af7-55ce-9cd9-8c1d2ddc0184,Backend,Java,test
+f9c87906-3804-5c42-b57c-a25071ecfb82,Backend,Golang,test
+1ee8ba79-13d3-50d4-be21-cf03a5c52c28,Backend,Java,test
+ac6a0416-f914-564c-a9a3-4b71b897976d,Backend,Java,test
+2b9e89ba-3ab4-530a-81c4-e2192012f8a3,Backend,C++,test
+5413a022-4668-5576-a84a-7313c285aa39,Backend,Node.js,test
+74ef5055-89c7-5758-8e29-8caf9a8c27d6,Backend,Scala,test
+39c3f191-853b-5146-89d6-16df43c6678c,Backend,.NET,test
+7ae0f318-277c-54bb-aff0-7a1680e06eef,Backend,.NET,test
+267bb2cd-2b59-595d-8bdf-33ff3aeaebf4,Backend,Java,test
+f56249c1-89ee-5731-a35a-234dada8edea,Backend,PHP,test
+68d9972a-8bd0-5812-898f-2e8638dde3f3,Backend,Ruby,test
+7bdb8ef5-8343-5dc0-916c-e4862c1533e5,Backend,Python,test
+22b168a5-563b-507f-be2f-ab769a6b6fb9,Backend,C++,test
+75e578ce-065c-52ca-a124-21ed02e17376,Backend,Java,test
+6dff7ece-8b12-5634-8e4d-850641b2dce9,Backend,.NET,test
+b20bdbfa-f4dc-5f40-852d-1b95735ee015,Backend,PHP,test
+2e873ef5-fb51-52b2-a31a-5fe61c73e8bd,Backend,PHP,test
+d113af83-bbbe-5032-9fe2-47be738002fd,Backend,PHP,test
+7ff13ffc-7c72-5309-9859-a8944e0a027b,Backend,PHP,test
+9d9dc244-6371-56c1-bde4-ff8e8a1765e7,Backend,Python,test
+d3db5949-1855-5dd9-9ceb-977a92173a39,Backend,Node.js,test
+bb2ab0f7-2d80-523b-ac3d-8c0529f12ae7,Backend,Java,test
+350d9076-60ac-5247-9cbf-f116e556ae90,Backend,Node.js,test
+3ab96266-7981-5314-bab0-8ecdaa9d5139,Backend,C++,test
+699c9d93-d539-59cb-a310-32c2413bfc37,Backend,.NET,test
+378d155a-d1fa-5216-9b44-a558ced65b59,Backend,Java,test
+c44b8981-6fa9-5a97-afa9-8278eed7dea7,Backend,Python,test
+45f7f8db-77a8-52ed-b9db-376081efd33b,Backend,Node.js,test
+ada05a38-f83d-5d7c-9860-f8a100119c25,Backend,PHP,test
+16216216-4d3d-5588-8a69-616e7c4bdce0,Backend,Java,test
+6ea1c8da-c47c-522f-9608-a7bca4346a72,Backend,Node.js,test
+5de97103-6889-5835-a21e-edf65387432c,Backend,.NET,test
+cf26895d-e82f-5f8e-bb2c-1d2cc4aabbdf,Backend,Python,test
+46f7ad56-5057-5e06-bd83-346e7ed88134,Backend,Python,test
+d6c961f9-527c-5587-9139-7a61dbcd4b29,Backend,Python,test
+803f14e4-5b5d-5c69-bad1-75e7d55e7d96,Data / ML,Data Analyst,validation
+eba8b6e7-8bdc-52f4-84c9-4ef655786a27,Data / ML,Data Science,validation
+8ca243a1-d9a2-554e-96b9-a053319cbc6e,Data / ML,Data Analyst,validation
+0207241f-d534-594d-bf0d-645f15b12675,Data / ML,Data Science,validation
+1b51a41a-5297-5b20-b7dd-c06f7b766f1b,Data / ML,Data Engineer,validation
+3b830353-dc16-58c1-9c9e-97690f7c8b5d,Data / ML,Data Science,validation
+1feb86bd-8430-5ecb-a7c2-7ed36bf698a7,Data / ML,Data Engineer,validation
+d4b62c6a-5815-581a-82b7-84ab58a08e27,Data / ML,Data Analyst,validation
+a0068fe2-bf4a-5558-93a6-b9a3fba2b72d,Data / ML,Data Engineer,validation
+a34d6320-e048-5ead-ad9c-59fa5aeb8699,Data / ML,Data Analyst,validation
+35ce1301-bd42-5c2d-9ce1-abb645064039,Data / ML,Data Science,validation
+a1538493-75ba-55fc-8308-938567167d5f,Data / ML,Data Science,validation
+625f1223-46b0-5354-80e9-3668cfe353f7,Data / ML,Data Engineer,validation
+76765e92-82c4-5940-8051-ea195fc5818e,Data / ML,Data Analyst,test
+df53645e-712e-5f5a-ab02-8cc78b2db9b6,Data / ML,Data Engineer,test
+2c1e8ddc-cb47-5412-be5a-b11766f66b16,Data / ML,Data Science,test
+1b367c63-bba3-5be4-98f9-9701d0080da3,Data / ML,Data Science,test
+a2664898-b991-5cb7-9c85-c59f73b67f4d,Data / ML,Data Engineer,test
+f9ed78ad-0e65-5ea8-b17a-45a492bc570e,Data / ML,Data Science,test
+934701ca-2075-5e21-b9d8-b8aa3e6112be,Data / ML,Data Science,test
+bd326304-4cff-5b91-86d1-433a83236cc3,Data / ML,Data Analyst,test
+6cc645c5-4605-5ad1-836a-75128ffa8526,Data / ML,Data Analyst,test
+c998d7bf-582e-5366-8540-1a68e9a30ae4,Data / ML,Data Analyst,test
+cb38081b-0d26-5a2d-833b-66f75e9bde32,Data / ML,Data Analyst,test
+1238ff44-994c-5684-a476-07f32eb98bdb,Data / ML,Data Science,test
+19e58406-04e7-5a3b-8f24-e68af2e6797a,Data / ML,SQL,test
+47193ad3-a077-5923-aa4e-e98b69159a9e,Data / ML,Data Analyst,test
+a895ac30-1f94-50c0-8b9f-c26f0dcfe03b,Data / ML,Data Analyst,test
+e6c70ba7-86b3-5647-9e33-4acaaa047082,Data / ML,Data Analyst,test
+31a1f37d-ac18-50f5-a506-50ed9c7392a3,Data / ML,Data Engineer,test
+dd3fc869-5aa8-5d23-bbad-2f7a77061015,Data / ML,Data Engineer,test
+700367f4-392a-59d3-a429-ef28b38c84bc,Data / ML,Data Analyst,test
+9325d080-7870-5a5a-bd24-49f75ec18f94,Data / ML,Data Analyst,test
+8e7d21ca-76a2-50d4-8633-a80ebdcaaefd,Data / ML,Data Science,test
+0ef25644-ca0c-5472-b416-d848097cfbde,Data / ML,Data Science,test
+e3dfcf1a-0c15-5a79-98fd-cd6bb92693e3,Data / ML,Data Science,test
+89595d86-7e76-5295-9da2-c5ff49071eda,Data / ML,Data Science,test
+75e8fc97-526a-5f35-b51e-3c177bf2684b,Data / ML,Data Analyst,test
+a274e63e-3ce3-5ea4-8c81-4ce42763ed74,Data / ML,Data Science,test
+4a36db2f-dbba-5b99-863f-a7cd18253575,Data / ML,Data Analyst,test
+62b514fb-c235-5753-89f8-bc54bac436a1,Data / ML,SQL,test
+87a38198-c19c-5f8c-a129-c817accae326,Data / ML,SQL,test
+897f8d59-39bb-5633-a3cc-826ee34c6c92,Data / ML,SQL,test
+50c34dde-41b6-5a67-8af7-c0e65b2705a5,Data / ML,Data Science,test
+4228d90b-4bbb-5800-a751-e2242d13db36,Data / ML,Data Analyst,test
+5096317b-a526-5c67-bb6f-84d08ba9605d,Data / ML,Data Analyst,test
+b6049408-b29e-5c61-930e-1b8d4104ab8f,Data / ML,Data Engineer,test
+9c5ea15a-0971-5249-a09c-a36196f77a29,Data / ML,SQL,test
+c0e1828c-e3c1-515d-8b37-6df3ef2dd692,Data / ML,Data Analyst,test
+e89f9672-e763-5a47-9140-10110ce611e3,Data / ML,Data Analyst,test
+fecdcf10-7583-5be2-9de6-0c8c6f774e5b,Data / ML,Data Engineer,test
+eb0e089d-53c0-5974-9e81-e6b518352fb0,Data / ML,SQL,test
+f760b6d0-8bea-557a-bd01-edb7091c9941,Data / ML,Data Science,test
+441f22a1-8f81-5524-9e64-052a9e93a9fd,Data / ML,Data Engineer,test
+ad38dc5a-509e-5458-be13-384014411a3a,Data / ML,Data Engineer,test
+c1cab07f-e13c-519b-ad43-b9c4ed77724f,Data / ML,Data Analyst,test
+da3f2a40-8fa3-55ff-8929-12d9a71de399,Data / ML,Data Science,test
+8f2d8008-8f2d-5618-a856-a1a5272ff588,Data / ML,Data Science,test
+44f337db-b307-5985-96b2-e651a31f022d,Data / ML,Data Analyst,test
+0bfa5ed1-e6be-5df9-86d6-f350e703ec35,Data / ML,Data Analyst,test
+f502d5c2-fbb2-53f1-9aa5-cffdb996d7b4,Data / ML,Data Science,test
+62dca1de-7d6d-5cb7-bacb-08f74135a098,Data / ML,SQL,test
+2ea72b26-bfd0-529a-a790-003b1202a14e,Data / ML,Data Science,test
+86366ab8-e634-5a26-b021-582157f9fafd,Data / ML,SQL,test
+de4ea5db-b421-58c5-8c4a-8b1c24bb16bc,Data / ML,Data Analyst,test
+1b69d5db-595c-5901-8418-0d051f6c0d1f,Data / ML,Data Science,test
+7560f1db-7af2-5ab1-843b-dd91f2eec859,Data / ML,Data Science,test
+09f19847-e4ad-5961-90d8-9115eec49a53,Data / ML,Data Engineer,test
+c7b222b9-c7dc-5d36-9d7b-845039bb04fb,Data / ML,Data Analyst,test
+5f3299a7-1cd6-5f46-bc26-e7cae84bdb61,Data / ML,SQL,test
+3a74cdf6-4fb1-574f-b846-cc80a3b10c69,Data / ML,Data Analyst,test
+1d6029e7-c416-550b-affe-0fa3ffc9642a,Data / ML,Data Science,test
+4031e957-b279-5b0f-8176-e0884324c93f,Data / ML,Data Engineer,test
+7d0408d2-3a33-5ad0-ae05-f3eea9cf04c4,Data / ML,Data Analyst,test
+a51d801f-f36c-5b8e-a423-3c772a9b61a5,Data / ML,SQL,test
+09a2ebcb-e73e-59b9-ae39-d8a8dbeae483,Data / ML,Data Engineer,test
+6b784a2d-e621-5300-be08-4d46384845da,DevOps,DevOps,validation
+ba710632-5b21-5745-a306-59898c79feaf,DevOps,DevOps,validation
+46f06fd5-0923-582c-b9f0-ca39e4937b3b,DevOps,DevOps,validation
+3bfbf46c-3fd4-5262-934c-dacb217424b9,DevOps,DevOps,validation
+b6111002-b8b3-5a6e-8245-4c1789603aca,DevOps,DevOps,validation
+d26b3742-7213-5dfc-b10b-f991991d048a,DevOps,DevOps,validation
+2a46502e-6527-536e-a9c3-cd609368d4fc,DevOps,DevOps,validation
+fd62bae0-0612-5657-af9b-89294436b463,DevOps,DevOps,validation
+eba196f4-3c49-5eb5-867c-c04dd645a625,DevOps,DevOps,validation
+baca07a0-d14c-5a30-a299-1227b3ed8299,DevOps,DevOps,validation
+6ebbe8e4-6f40-5feb-9d17-af6296187d67,DevOps,DevOps,validation
+c81453a6-5d81-5a5c-bfa5-796233d9b51f,DevOps,DevOps,validation
+0dad9683-1777-500e-a929-5e9d2ec2e8f1,DevOps,DevOps,validation
+8f4b1425-2bb6-5988-b4a0-007a43868278,DevOps,DevOps,test
+72d6d719-6f44-57d7-9332-bfcca37cf155,DevOps,DevOps,test
+2a59c701-f473-5394-b27f-0b7a5ed91c77,DevOps,DevOps,test
+147aef7d-1fee-5bd5-8c4e-00212007dd82,DevOps,DevOps,test
+11976396-0271-5abc-925e-a212946af248,DevOps,DevOps,test
+8e3cdf5c-85b2-5c4c-b328-362475579c50,DevOps,DevOps,test
+4f07c650-eeb3-5495-bce5-270114f7339f,DevOps,DevOps,test
+04b953aa-051d-5e2a-878d-fe95bcf1b1b8,DevOps,DevOps,test
+bb6449d2-1233-5eb5-9eb0-dd31db72e61d,DevOps,DevOps,test
+0f2b76f2-ed20-581f-8fc9-7807e1c3c2c0,DevOps,DevOps,test
+6a35648d-b543-5973-8558-9c7efbf3b9f4,DevOps,DevOps,test
+f3e487b6-26c3-5afe-a7b8-03bf649ce860,DevOps,DevOps,test
+3535ca45-6124-5432-aa18-b800c2dec40f,DevOps,DevOps,test
+ada9e1ac-ab7c-559c-9245-3e45d74f4c99,DevOps,DevOps,test
+fc76f923-face-570e-8221-e3189070aa60,DevOps,DevOps,test
+260c6058-a9ab-57b0-9c2e-39464f966f81,DevOps,DevOps,test
+06293294-397f-5e9d-bbfd-2bcf7489777d,DevOps,DevOps,test
+f3ccc6ba-71f3-5991-8c31-9ba6a2a71063,DevOps,DevOps,test
+7ec5d30f-c482-5ce9-9759-ed250047b214,DevOps,DevOps,test
+9245193e-8afb-51f1-b76b-9598762aa7e4,DevOps,DevOps,test
+fe0cf163-58c0-5e2c-a45d-9e4127382548,DevOps,DevOps,test
+f81dd742-1f5d-57b4-b143-9ac5fab49546,DevOps,DevOps,test
+e8ebb789-d717-51b5-a41c-684d03dd08cd,DevOps,DevOps,test
+8b6d002e-e22f-5383-b311-62848ab9e3c9,DevOps,DevOps,test
+4b7307a1-64c0-5486-bd53-9c99ccdb9466,DevOps,DevOps,test
+a92e3c4e-2ec5-55fa-a59b-6853113855b3,DevOps,DevOps,test
+c33a0de5-192d-5264-8a04-0d6009f13109,DevOps,DevOps,test
+ad58f9fb-5599-5f13-81a3-971cb5a3412d,DevOps,DevOps,test
+343e6b21-a18c-5f17-9811-c79e1dc614c6,DevOps,DevOps,test
+5013106a-cdf4-5106-86c3-74675940e813,DevOps,DevOps,test
+4ec62958-afa0-541d-8b4a-dc737799f203,DevOps,DevOps,test
+5530f514-f765-5424-a277-cf8f2b5d4d09,DevOps,DevOps,test
+9400d90a-bde5-5789-834a-c7c083067ad1,DevOps,DevOps,test
+0d5c0b91-9326-5f98-a9e0-15bfcad65bbb,DevOps,DevOps,test
+c35d4ca3-cdec-55a3-8157-a94e1add4d90,DevOps,DevOps,test
+8e2ee861-9ad2-5460-982c-47be74685b59,DevOps,DevOps,test
+b365a588-ccaa-5d0b-a62c-09a7d2860dbe,DevOps,DevOps,test
+c778f4ac-cfb1-5ec3-8b60-928168010967,DevOps,DevOps,test
+1bf2be20-6bfa-5f10-9ae6-e090f87980c2,DevOps,DevOps,test
+16a7098d-dd5e-5dec-8dc4-ac7a66d9ac65,DevOps,DevOps,test
+c650f90b-96b7-598f-94f8-9ceb1d19aa36,DevOps,DevOps,test
+96c2c404-ccdd-53e2-b606-6394bbf797cc,DevOps,DevOps,test
+47cc5ccc-be59-5f31-8690-2d2aea9c4744,DevOps,DevOps,test
+526b68fb-e253-50c5-a434-5e1a295c241f,DevOps,DevOps,test
+3129f880-11c0-514e-b9da-54337158746e,DevOps,DevOps,test
+32e1e139-f5d8-5f89-9e42-969fcef85eb2,DevOps,DevOps,test
+95b03399-c257-5924-a119-4bf4ad4c40b3,DevOps,DevOps,test
+2d0629af-d17c-53d2-beff-85bfc0f2e548,DevOps,DevOps,test
+58dd1d4b-7080-59df-aa87-531cc3734c36,DevOps,DevOps,test
+c7e259b2-03dc-5b51-a7e0-53d184a861ea,DevOps,DevOps,test
+2fc0f548-afc8-5db6-afc5-7183def23cb5,DevOps,DevOps,test
+cd3dcfeb-0975-5ba5-b70e-8cde216f34e8,DevOps,DevOps,test
+207c1d67-34f7-5c71-b7c8-0682758f9571,DevOps,DevOps,test
+01cf1252-ce51-54ff-832a-9e0723887cf1,DevOps,DevOps,test
+3c8c2865-d55f-5ee8-a88d-59b8a8a14c43,DevOps,DevOps,test
+158a2bc0-97ed-57ed-a51d-c1d1b2360c2b,DevOps,DevOps,test
+7ffeda44-11e9-5860-a60a-dcf0aa07baa4,DevOps,DevOps,test
+2c347a26-5b92-5fe3-91e7-41c33421d977,DevOps,DevOps,test
+61ae3b57-82e4-5361-b8ef-1d9ce6e254c6,DevOps,DevOps,test
+187895c3-cc15-5bbd-95d4-4757a473e71b,DevOps,DevOps,test
+c8527c36-2db3-5b92-a6a2-e2dc6c35802b,DevOps,DevOps,test
+6ec74bb8-f5b4-5ab2-9be5-6274983d3f00,DevOps,DevOps,test
+82a7700e-a92b-5636-8964-15076a44aae6,DevOps,DevOps,test
+bd4efe4d-dd2a-585b-b1a2-d275d8fe510e,Frontend / JavaScript,JavaScript,validation
+719f1d79-d3b8-5663-bb88-9664b4070f30,Frontend / JavaScript,JavaScript,validation
+85313c7e-17e9-5f4e-b9b2-32eb031f9f48,Frontend / JavaScript,JavaScript,validation
+378bba00-4fbe-52f3-920f-9988a34f2855,Frontend / JavaScript,JavaScript,validation
+4d292f83-da24-5ea3-886f-df0410f31530,Frontend / JavaScript,JavaScript,validation
+b18b8099-a344-5df3-9e2a-f5b00d6f0073,Frontend / JavaScript,JavaScript,validation
+c7bef6ef-cad4-5c20-af09-0f8c0deb010a,Frontend / JavaScript,JavaScript,validation
+7b67ea38-0984-5b0c-b421-c2602a4b727b,Frontend / JavaScript,JavaScript,validation
+129627a9-648d-5951-9e24-9b200dd49835,Frontend / JavaScript,JavaScript,validation
+f761a10b-cd3c-59f4-ac37-9c3c13dfce41,Frontend / JavaScript,JavaScript,validation
+73e6f8a8-b492-58d5-8035-6371f5fc0349,Frontend / JavaScript,JavaScript,validation
+b8fbfaed-8fd3-5f4e-9533-1d27a3fc200f,Frontend / JavaScript,JavaScript,validation
+130614b5-11c4-5b6b-8e54-34e4b8e35594,Frontend / JavaScript,JavaScript,validation
+cf366927-132a-5a6b-bf0c-e50d30c26fb8,Frontend / JavaScript,JavaScript,test
+9c8cc555-dba4-55e8-b63d-5c45c63b8b09,Frontend / JavaScript,JavaScript,test
+4dbc1d7a-06d6-5b82-8a6a-a88bf393dbac,Frontend / JavaScript,JavaScript,test
+843796fb-8a5e-5765-a350-dc55f81a847d,Frontend / JavaScript,JavaScript,test
+3b3eec8f-4442-5104-a428-fac7935fc17a,Frontend / JavaScript,JavaScript,test
+7a4d2c8d-8898-5485-bca7-b8d2000b961b,Frontend / JavaScript,JavaScript,test
+fcc50e48-ec2f-5c14-8558-892db4e763ee,Frontend / JavaScript,JavaScript,test
+424b3aaf-8627-5766-ac6a-e7b3fc0e6d55,Frontend / JavaScript,JavaScript,test
+b33cd4c1-7226-5bc7-9af6-761bac67c33b,Frontend / JavaScript,JavaScript,test
+09d79340-528a-50bb-86ce-2f3d3884cfb5,Frontend / JavaScript,JavaScript,test
+b4a38e30-709b-58de-8944-4a59395a10ee,Frontend / JavaScript,JavaScript,test
+c43029ce-1003-569a-a95a-3b352a377a59,Frontend / JavaScript,JavaScript,test
+569377af-3c63-5b92-aafb-283eaa78fe9d,Frontend / JavaScript,JavaScript,test
+fa8fec02-36cd-5426-baab-0bb79f34ee3e,Frontend / JavaScript,JavaScript,test
+52f2e057-b6b3-573f-b56e-4790a645886e,Frontend / JavaScript,JavaScript,test
+8d1f31de-0c7b-5315-b919-e609878a97be,Frontend / JavaScript,JavaScript,test
+a04d4b2b-a48a-592d-8a7d-298fae362b75,Frontend / JavaScript,JavaScript,test
+c5fa9889-7fab-5b66-a56d-0c417875f651,Frontend / JavaScript,JavaScript,test
+2532a25f-4776-5ef4-987e-4c12c7c9c6b8,Frontend / JavaScript,JavaScript,test
+f7d91fa6-6d7b-5089-b0f0-7fb9b15bf5e8,Frontend / JavaScript,JavaScript,test
+3e17eb4b-302c-5cc3-89fd-ab718752b57d,Frontend / JavaScript,JavaScript,test
+6554b8c4-f64e-5771-9909-382c389fa40a,Frontend / JavaScript,JavaScript,test
+ef8eebbc-f36a-53a7-950b-7ecf4ee9e8f6,Frontend / JavaScript,JavaScript,test
+8372683b-d83f-5056-a422-f04b885f8e5e,Frontend / JavaScript,JavaScript,test
+52cea2f0-1234-5c41-b12e-645ea236ee90,Frontend / JavaScript,JavaScript,test
+900f866d-60b9-5d97-8de0-83096bade087,Frontend / JavaScript,JavaScript,test
+b17bdeb9-393e-5aa1-b40b-c69bf6f6f15e,Frontend / JavaScript,JavaScript,test
+287b7444-45e3-5541-aaf2-0b5bff6fdc32,Frontend / JavaScript,JavaScript,test
+dc5a923e-3aef-5348-892c-92d8834940f2,Frontend / JavaScript,JavaScript,test
+561a3260-7882-5998-987e-79b2357c65f4,Frontend / JavaScript,JavaScript,test
+48e6b54e-a2bb-5be3-b930-d56a8ea3a30c,Frontend / JavaScript,JavaScript,test
+7bc62f8f-71aa-569e-b2d0-1605411371c2,Frontend / JavaScript,JavaScript,test
+074f5e28-6d29-5805-b4da-35d5f6103fcf,Frontend / JavaScript,JavaScript,test
+04a1d856-9af3-5288-b398-552ff50f5c8d,Frontend / JavaScript,JavaScript,test
+1c50d3bd-fcbf-5a0b-98e6-652a0dc24e4c,Frontend / JavaScript,JavaScript,test
+35fa8712-9e89-5096-bae3-d9ebe4e53fe4,Frontend / JavaScript,JavaScript,test
+63989993-869e-592c-881f-721670feabe6,Frontend / JavaScript,JavaScript,test
+b32042c5-8a5d-52e2-8377-87abc8462cc6,Frontend / JavaScript,JavaScript,test
+7fc2012d-31d5-5b8a-b529-68d0fc4c8a19,Frontend / JavaScript,JavaScript,test
+faeadefe-c4c2-57d8-97f2-98e1c3c2ce52,Frontend / JavaScript,JavaScript,test
+1195782c-16e3-5121-ab85-55caccac8803,Frontend / JavaScript,JavaScript,test
+a539129d-d9cb-52e0-baeb-dc89c00cac01,Frontend / JavaScript,JavaScript,test
+d8869a2b-98ca-524a-b7f6-b8f0666262de,Frontend / JavaScript,JavaScript,test
+dffe86d9-cb5e-55c0-9ac7-6e3da23cdc4f,Frontend / JavaScript,JavaScript,test
+f8d7cfc6-641c-52fb-8fb3-0dddf92daaff,Frontend / JavaScript,JavaScript,test
+4f0fe683-9a50-545c-808f-02115d7f5024,Frontend / JavaScript,JavaScript,test
+ddeb8f68-3e7e-51d7-bbf6-f0805963e3fe,Frontend / JavaScript,JavaScript,test
+a2bbcdc6-90cf-5abc-b83f-8a2a83f44b10,Frontend / JavaScript,JavaScript,test
+d5956b9c-9c83-5b6a-b5b3-7751d215ab84,Frontend / JavaScript,JavaScript,test
+e24584ef-9cb3-59ef-a653-4fb2a5e27f25,Frontend / JavaScript,JavaScript,test
+326e8085-02f1-504e-9b8d-305829ae455e,Frontend / JavaScript,JavaScript,test
+25222e2b-9e3d-5c30-a000-98568541ccdb,Frontend / JavaScript,JavaScript,test
+4aee17be-9460-53b2-8a31-b5423ba12aab,Frontend / JavaScript,JavaScript,test
+41b09513-d360-5691-bdd9-a750d3fb6f3b,Frontend / JavaScript,JavaScript,test
+59c059f7-e7a1-51f4-a02f-fc25489ab54d,Frontend / JavaScript,JavaScript,test
+2984cf96-5245-5b9e-8b13-b39cd1ab9e3e,Frontend / JavaScript,JavaScript,test
+700c0b20-34d2-542b-b530-487be7422469,Frontend / JavaScript,JavaScript,test
+a0a11e86-40ca-56ec-942b-f4f6fcd523e4,Frontend / JavaScript,JavaScript,test
+14739e6a-c22e-588d-856e-f8a4cd80b40b,Frontend / JavaScript,JavaScript,test
+1b24ff3f-6a02-50e2-a7b6-174af83ec645,Frontend / JavaScript,JavaScript,test
+0f189416-8fda-5511-878e-77738a6796b5,Frontend / JavaScript,JavaScript,test
+f244a5bb-da6f-528f-9e5c-ff1b95d1f8b0,Frontend / JavaScript,JavaScript,test
+4c1755fc-be62-5f50-8758-db43beb86595,Frontend / JavaScript,JavaScript,test
+fe568dab-21e1-5e53-a467-8d9d780b5dcc,GameDev,Unity,validation
+d2c24cf9-ff43-53b0-a189-aaf6c4310d9f,GameDev,Unity,validation
+452e9e70-8816-599e-9fe1-1c0baaff704a,GameDev,Unity,validation
+89167671-3cf6-5b3f-b4d5-2b7800d5a373,GameDev,Unity,validation
+21bcbbff-e34d-5d42-8a0d-0e76da8f3807,GameDev,Unity,validation
+c3d057d7-8e05-5411-b952-de7f7af14271,GameDev,Unity,validation
+68af711c-6c7d-5948-bf66-13372bd6eb17,GameDev,Unity,validation
+2841162a-101d-50a7-ae03-f49bde3a1884,GameDev,Unity,validation
+e62a6469-de55-57e8-8c03-e777d05e9ce8,GameDev,Unity,validation
+22723dd0-9c79-5335-acaf-6c9ca876fb8e,GameDev,Unity,validation
+927d85c1-e0cf-5ffc-99de-52eca6dd5ab1,GameDev,Unity,validation
+7c317622-07dc-5a87-bdc4-8c2db2e6e59c,GameDev,Unity,validation
+84627561-8d01-532d-bc23-a872e3c92688,GameDev,Unity,test
+2c9ed484-aa77-5fc3-8fc3-47f1a2e771c6,GameDev,Unity,test
+3794d444-6c3e-5dbe-b323-afe56d90b6e0,GameDev,Unity,test
+65713ec1-6c77-5abc-8016-fb6a16cc7bd6,GameDev,Unity,test
+e2618689-4afc-5ae7-ac90-6c8c7c0c1c2e,GameDev,Unity,test
+5e06eece-a2ed-5d9a-8f94-2d2943f935f3,GameDev,Unity,test
+d82f5291-9350-5649-a21f-2ba323baba98,GameDev,Unity,test
+1efff137-ac21-51b5-9b8b-0f4782f330a0,GameDev,Unity,test
+bae14931-082c-582b-b464-24d8da144475,GameDev,Unity,test
+f4587f91-ef4c-5edc-b0ba-19a893e19f93,GameDev,Unity,test
+219fd8b3-644e-5c5c-90b8-c66cc768ee5b,GameDev,Unity,test
+0906cfd0-6457-5f8a-9bf1-433d967e2b51,GameDev,Unity,test
+805a88a3-0d11-53fc-962d-7434d1a64fe7,GameDev,Unity,test
+cfa13382-8917-5f50-a185-fb0c19a9ff13,GameDev,Unity,test
+6be71cde-513e-5ef1-b22c-991909cfda64,GameDev,Unity,test
+2f288d6e-8adc-5219-b4c7-2e7812196470,GameDev,Unity,test
+388bb70d-9451-58b8-8d2d-eec466eb0b60,GameDev,Unity,test
+06a42592-f1bc-5799-80f1-e193c94c8da2,GameDev,Unity,test
+0a0155bf-276c-5f07-a675-60fe7cfcca3d,GameDev,Unity,test
+06e97192-1d65-565f-b3e9-f3a816e4b86e,GameDev,Unity,test
+b4b41a3c-b626-5548-af92-660fb28e1c3a,GameDev,Unity,test
+3e4cc8de-b2c5-53c9-9ce3-6c63618d7112,GameDev,Unity,test
+37511442-7c68-5efb-9f25-dcc53d82a288,GameDev,Unity,test
+46e7227d-4522-58ce-bd86-d7268eb7de0a,GameDev,Unity,test
+e62691e0-0363-56ab-9a32-64468011f10e,GameDev,Unity,test
+88e35a3b-504b-5bca-8c5a-571f4b16cc52,GameDev,Unity,test
+218f6a03-89d1-5ddb-b194-3c377e826736,GameDev,Unity,test
+c3dac9f3-38c8-59cc-9902-683f88282073,GameDev,Unity,test
+57f77e98-10ca-5827-8f06-3d1d966471b6,GameDev,Unity,test
+35b5a153-2e46-5995-9336-3f4546da14fd,GameDev,Unity,test
+a55161d7-cabc-579c-92f1-a13c42c992a0,GameDev,Unity,test
+52ad5bab-683e-537c-8075-cc1fa7cccac2,GameDev,Unity,test
+e2c87be1-be9c-56a3-a2a0-994a9d912c4f,GameDev,Unity,test
+01294cab-93d7-5c53-9bb1-e2db2c2ae440,GameDev,Unity,test
+3a7f2970-9e4d-5d55-b21e-f5d67241c6c3,GameDev,Unity,test
+8b82d134-f8b8-58e4-8cdd-fd59259e260e,GameDev,Unity,test
+ec8c435e-ef24-596a-bfba-47e66f276137,GameDev,Unity,test
+f9b6ecb7-8d58-555b-a454-88d63555f89a,GameDev,Unity,test
+2747a0c0-3404-50a8-b631-1a8bc9aaf4d6,GameDev,Unity,test
+56a4ff8d-4c12-5c07-b6eb-a424971592aa,GameDev,Unity,test
+aa646784-5561-555e-8b30-dc46509c0993,GameDev,Unity,test
+482093da-9737-5b57-9bb2-558fd6a70d0b,GameDev,Unity,test
+66a1387e-b68c-5615-9269-0450963b86be,GameDev,Unity,test
+0a64cf3a-135e-590c-98f6-5ee8761b063b,GameDev,Unity,test
+a8828717-9432-500b-8b7d-b965b55963d5,GameDev,Unity,test
+c9a71e2a-6dc9-5f84-b22c-7882420c9829,GameDev,Unity,test
+457c6d0e-b9bb-571e-8001-1a52423a4a02,GameDev,Unity,test
+c57df2a0-efb8-531d-af26-c48399327e4f,GameDev,Unity,test
+cf92a464-00f7-5edf-929d-cf644ccb5a28,GameDev,Unity,test
+2e66cb6c-813b-5043-8976-b43138dbfbdb,GameDev,Unity,test
+f7b0d2c1-4ad5-5a91-9dc4-eb5277aa6dd1,GameDev,Unity,test
+f5f6cf16-b042-5d19-891e-2212f618e773,GameDev,Unity,test
+95060604-1842-5ea5-889e-1791ef41a783,GameDev,Unity,test
+f74b195f-db8d-5701-9145-99d9d2d0e206,GameDev,Unity,test
+7e66d33d-6e52-509e-8325-deea4d562f1f,GameDev,Unity,test
+9275d7f2-c7a3-5a8f-ac7c-870b03a926ea,GameDev,Unity,test
+b117894b-aba2-5b13-a74e-d91d91a389b2,GameDev,Unity,test
+c01cbff0-a7a9-58d1-b10d-0e26e8d0951a,GameDev,Unity,test
+3ccf7521-7934-5000-a643-5f05daa20bfe,GameDev,Unity,test
+8fdbb299-b121-5c88-9b60-73247ce6111f,GameDev,Unity,test
+2212cccb-be95-5133-8e37-02a4725643ed,GameDev,Unity,test
+3cc93451-ef3f-5f63-8d21-bd3614b6b823,GameDev,Unity,test
+591958f6-18f1-5c6f-af6c-0ac684da30a5,Mobile,Flutter,validation
+9f29c490-0085-5a1a-8bad-7aafd476f5fa,Mobile,Flutter,validation
+7a37ad1f-20d2-5018-b315-b1366c307f24,Mobile,iOS,validation
+a3e01947-12c5-50de-a129-a99779cfc1d2,Mobile,Android,validation
+fc3e7596-a57d-522e-9afd-d1545eca3f48,Mobile,iOS,validation
+171dceb8-fc9b-549d-90c1-7bfc2693aafe,Mobile,iOS,validation
+f4b872e7-a038-5c53-b87d-308f5a01139d,Mobile,iOS,validation
+1fa56a5b-e428-5c7c-a7ef-aaee0a459b9f,Mobile,Android,validation
+bd586b2f-7fd0-5bbf-80ca-26ba536200d5,Mobile,Android,validation
+f30f17d7-3604-5c85-8a52-ce797e2933c1,Mobile,iOS,validation
+c3c7a20a-65cb-509d-8194-58585e39c8df,Mobile,Android,validation
+457297ca-c203-5d67-b2ed-01a18159b268,Mobile,Android,validation
+9248ce47-845d-5fd6-a106-468e9349047a,Mobile,iOS,test
+43514048-feff-5931-aa6b-8b1d89abb3ad,Mobile,iOS,test
+0855c697-4d48-53b5-82af-98a56fa70493,Mobile,Android,test
+0c072bee-e226-5d0a-b000-5f2d7aa4e17d,Mobile,Android,test
+a11691cf-8f5b-555b-a50d-e389350c65f3,Mobile,Flutter,test
+64a24d7c-736e-5975-b144-afacc9503009,Mobile,Android,test
+69fa187c-ef8c-5c7e-9d02-5904e832e3e8,Mobile,Android,test
+4086a1ba-5331-598a-8b08-c3cff607b297,Mobile,Flutter,test
+883dc1e3-a56d-5ee2-9d6e-e4e3f1f668cf,Mobile,iOS,test
+21f1d5f7-f8cf-5cc7-af1b-5468bd80f8dc,Mobile,Android,test
+bd215944-47f2-54fa-bc05-def0b8edf3b7,Mobile,Android,test
+18dc9e8b-b292-5a43-98a0-f704d9410fcc,Mobile,Android,test
+47002381-c9da-57d1-b185-0966c50ff05a,Mobile,Android,test
+026cb160-da7d-5786-bd22-e42d12820f91,Mobile,Android,test
+cc7d279f-09f8-5895-8c34-b6f9ea0f5df2,Mobile,Android,test
+e60ae9a7-3cac-5072-972a-7953c4e3b08a,Mobile,Flutter,test
+ca401092-9d39-5428-8cc7-d4ffcb7ea7cc,Mobile,Android,test
+0c6c600d-ecd5-54fa-83f1-9609131f8538,Mobile,iOS,test
+9d08bde9-bec5-5ee5-8da7-169fced8c32a,Mobile,iOS,test
+44a5ca44-3bd3-5cf4-94d8-284c52a8af4f,Mobile,iOS,test
+b6d9ef5d-eea8-50d9-b4b4-055ccb2ee95a,Mobile,Flutter,test
+d0344552-a8ee-57fd-ac84-8cbaed0c9393,Mobile,iOS,test
+f28a1ba0-28d6-5e8d-bcf2-e09b43c504c7,Mobile,Android,test
+5fbd9542-cb86-5d47-9274-04e339b4c3d7,Mobile,iOS,test
+3e156b51-d453-5406-8426-8949037b2609,Mobile,iOS,test
+471190c0-9283-5316-bf55-c1e2faed1a03,Mobile,Android,test
+bddfdfbe-2a01-5dc3-967e-029db80a9264,Mobile,iOS,test
+637b8316-39dc-5374-8f49-b0c50f1af3b2,Mobile,iOS,test
+24ab68bc-277a-521e-941e-62240eb063a6,Mobile,iOS,test
+e6cefbe0-424e-5423-bede-442191b13993,Mobile,iOS,test
+1786d802-5dd7-5a25-a57d-1db087ade030,Mobile,Flutter,test
+7b3818c7-a1bf-5c70-8665-8575bea8b912,Mobile,iOS,test
+f4d70064-8748-5660-b674-f50d336719fb,Mobile,iOS,test
+11d931ea-2a8f-5f85-9aea-e65cdad28200,Mobile,Android,test
+e2ea8ce3-1bd3-536c-a6c2-9b0f75e72f43,Mobile,Flutter,test
+b74cdb10-2c1d-5300-ac1d-12284a041d24,Mobile,Android,test
+16f97ff5-7dd7-5601-b538-ad4d59ebdca1,Mobile,Android,test
+e19523cb-37f9-59c5-a1df-1052e97ee2bf,Mobile,iOS,test
+5c63b9c2-ad61-59a8-ad0a-50c1f207a5c2,Mobile,iOS,test
+fedec8ca-f6d6-53ec-8c63-46cedc72b62b,Mobile,iOS,test
+0d890cbb-b772-5ab1-ac27-bc8e15ca40ad,Mobile,Flutter,test
+8896de11-4b3c-5001-b475-031351b88079,Mobile,Android,test
+21992fc7-34fd-5c51-82a4-ce92bbe1ff39,Mobile,Flutter,test
+94c0b61a-08e1-55f6-9fca-3260d6d8b2cb,Mobile,Android,test
+fa42430a-aac2-5d2b-b78a-6667502cb749,Mobile,iOS,test
+6044fb9d-a605-5970-b280-55666533192d,Mobile,iOS,test
+8c147660-9e67-5393-a871-cd4e6197e03e,Mobile,iOS,test
+ca286ba5-f65f-5845-a0fc-0405c0107e99,Mobile,Android,test
+b1dbdffd-fdf2-58cc-8dd7-07b912b481e9,Mobile,Android,test
+949d1929-7db8-5427-826b-273c009c7bc0,Mobile,Android,test
+4bdfc020-10dd-51dd-a00e-21f8c2e5f266,Mobile,iOS,test
+3d4bdb94-ff07-57eb-9f48-5e5c220f23d5,Mobile,iOS,test
+99f56c0e-022e-53a6-8aba-7d5c1188c916,Mobile,Android,test
+b9642bc6-a76d-5de9-9b97-41f1aa7012ed,Mobile,Flutter,test
+a63fdc11-fe95-584d-9a91-5b35849c83e5,Mobile,iOS,test
+48a7c0df-bf9b-5f95-a2d2-3941c44de5aa,Mobile,Android,test
+5053c156-c248-5b84-b660-d154ebb78650,Mobile,Android,test
+eddf23dd-11f1-590f-83d7-fa92f0a73039,Mobile,iOS,test
+f3cbd925-b763-54a4-b465-7698d34a8573,Mobile,Android,test
+e4ea34d0-b926-5bba-86ab-ee08e5b1f551,Mobile,Android,test
+665d29bc-a682-560c-aea1-9a7d16fe83bf,Mobile,Android,test
+0bab587d-9193-5e50-88d5-7e607c17b71b,Mobile,Flutter,test
+4ea563d1-9744-5f4d-b321-4ae4b7b23345,QA,QA,validation
+b7f971c7-28be-5583-b1c3-b2fc9217a2b5,QA,QA,validation
+5398118e-bba6-52d2-86fc-4ab581b88427,QA,QA,validation
+ad15ebfb-9ba9-5ccd-9843-8bb700724ccd,QA,QA,validation
+ef03e76f-673d-574e-ac03-7e9510d0e1dd,QA,QA,validation
+40ca776c-8ec5-5241-adee-c98129316269,QA,QA,validation
+f760d875-9a5e-5113-86b1-ece8d7f24f1b,QA,QA,validation
+d94fb862-524c-5a2d-8f57-b2e0fac38731,QA,QA,validation
+33358e58-d6eb-5f9f-bb9d-b93549537431,QA,QA,validation
+d7d5a3df-c19f-56aa-866e-601d7ba60b08,QA,QA,validation
+7258b998-07a5-5f6e-8ae1-37e7f8ee6300,QA,QA Automation,validation
+6374274d-5c8c-57b5-b547-7031eba40a9a,QA,QA,validation
+4da25d2a-e738-589e-9a60-a399bd7f87d1,QA,QA,test
+09e35a11-d869-578b-b8b4-025671b2cb81,QA,QA,test
+9615463d-0af3-5bad-9b37-c03b22f79bb7,QA,QA,test
+8eb8b739-0a3c-5056-9da6-33a08fa8ab3a,QA,QA,test
+5ba07032-a2e3-59b2-8ee1-837bfecdc55a,QA,QA,test
+e36dacc2-f311-5e9a-8db8-410ab4263534,QA,QA,test
+4f0cdd61-b255-5391-a62e-c15c1f00d65d,QA,QA,test
+3beae45c-29dd-58d0-b559-7ae9a2a0ebd9,QA,QA,test
+e3d2ed82-407f-5762-9896-3ef9f87b9124,QA,QA Automation,test
+0e0cbd25-976e-5979-b3ac-fabc1bdc8451,QA,QA Automation,test
+024c32cc-5100-5577-835f-ecfd5045295a,QA,QA,test
+638b74ec-db37-5eb3-83eb-3c2064487d9d,QA,QA,test
+ec690fd6-9444-55aa-8ba6-4cd9797b9a61,QA,QA,test
+4d79bd65-67cb-5789-9bda-234906d42b7e,QA,QA,test
+c8aef4d6-597a-5a4c-9c22-3d402044a30b,QA,QA Automation,test
+e932ac6d-3d70-5c44-9f1b-6d7ac485eb08,QA,QA,test
+a8b5e3a3-c930-5f58-a328-2e3ac388711d,QA,QA,test
+943f1424-5eaf-55ad-8e42-5c75920d15e0,QA,QA Automation,test
+e331107c-ac60-59d8-98b6-e22007803929,QA,QA Automation,test
+82313d1f-424e-553d-9d14-24c63e06ba4d,QA,QA Automation,test
+273a84d7-3d9d-577e-9117-da0f7f6e6ef7,QA,QA,test
+ab055fcc-1444-5e93-9690-d4993cec3ebc,QA,QA,test
+e95a1b89-0301-5756-87ce-e3ce256a83f9,QA,QA,test
+f8892a67-8dc9-561b-87dd-e28e884dcb3a,QA,QA,test
+2d0a7bad-5691-5ea1-8cdd-00eb877aa25f,QA,QA,test
+7d13314c-679c-5f5c-afc6-cc415c711e10,QA,QA,test
+d6f8c34c-80de-59af-8918-e6a404594192,QA,QA,test
+9dbb853d-03e1-5393-8244-258935b6b2a4,QA,QA Automation,test
+2d55168d-a8a6-5548-96c7-30c175a60025,QA,QA,test
+7b1361df-c898-5796-a93b-5aa04b707a7d,QA,QA,test
+df96c84a-bc55-5c84-b217-058548751cb2,QA,QA,test
+857a38cd-4e4e-5965-ac4d-95fc461277e6,QA,QA,test
+658315cd-ed37-5126-9dda-8c4456916045,QA,QA,test
+4b1de98f-94dc-5c47-a4a3-1cab5adf886d,QA,QA,test
+2c4d40ec-ebfc-546d-9f9b-f793e8538001,QA,QA Automation,test
+e4f7d9f4-4d2c-56d2-b421-2d831b6602f2,QA,QA,test
+d1a57046-88f4-5f95-9359-c2e168cc5a08,QA,QA,test
+0c45b6a8-7c21-53fc-975f-11f8b850e9ab,QA,QA,test
+f0c5a562-7204-5a89-bbbf-255c7348488d,QA,QA Automation,test
+9080dbe6-25f7-5527-9acc-096c246c5c52,QA,QA,test
+468ef60f-cd02-5054-8791-45a4736576dd,QA,QA,test
+367fea3c-4042-57d2-8335-fe3447222a02,QA,QA Automation,test
+44b436ce-f815-509f-a357-427dbd2bd64b,QA,QA,test
+b6a6ff5f-77e0-50f7-aaf9-ea404700e381,QA,QA Automation,test
+eea30e6b-75ca-5361-9776-2a53e7dbc6f6,QA,QA,test
+9755d06c-ef74-5480-adab-c93cb9a31861,QA,QA,test
+62a290d7-c07a-5b64-8ad1-9490c24d8837,QA,QA,test
+cfdecf11-0850-5def-81f5-3a8850d3d633,QA,QA,test
+49d23cb3-e7be-5d17-bab4-5b5d628ebb22,QA,QA,test
+7d350dff-2d4c-5483-9ea8-b2ec2cca1a93,QA,QA Automation,test
+d08f44ec-c44a-5652-9e6a-639ac12839ed,QA,QA,test
+742f302e-3404-553d-bef2-9cde3ae075fd,QA,QA,test
+c33a3df8-8b92-5350-ae10-ed457905f357,QA,QA,test
+6792ef1d-ca48-5e85-a5f9-f7916935751b,QA,QA,test
+1f5d8f5a-cd22-57bb-814f-de02e29442fe,QA,QA,test
+ce059ac2-58ec-5a3e-a608-0800259e5346,QA,QA,test
+3cac4727-d30b-5600-a3a8-d82b3a0120e4,QA,QA,test
+d7c0f9f6-52b2-5ece-990d-a93f80d97195,QA,QA Automation,test
+e2336706-0ab0-5e7e-a838-6dbb39b92338,QA,QA,test
+225e347a-002d-578e-bd73-7987fbf85553,QA,QA,test
+6508d2a3-6c06-5a19-bac7-260215291853,QA,QA,test
+c58be7d5-fe1d-514d-a811-3cb02d3e6246,QA,QA,test
+308aba7e-e4a4-5846-8cc1-f8be4ad45c88,Security,Security,validation
+5a4de719-bbb0-581c-a00b-e67e37312d70,Security,Security,validation
+c7ae9e94-427c-5912-974d-d5c8f9122cae,Security,Security,validation
+e8b5d134-1970-56d0-b7b7-084bf65fc290,Security,Security,validation
+41143714-514b-50e6-a823-fd96172ad15f,Security,Security,validation
+45a56b19-eb28-5efc-bf42-2e784ce1f0a2,Security,Security,validation
+f2001b6f-ac66-506f-bf83-f53ce797c62d,Security,Security,validation
+62450d70-831b-5b19-bdf8-05a85edc1687,Security,Security,validation
+5fc96c79-2f52-5703-b1d5-24ba0cfd35e0,Security,Security,validation
+e44e45a5-db13-5b1b-86e1-9f805576abf3,Security,Security,validation
+a63743eb-ad68-5024-9a91-87d561a0c8f7,Security,Security,validation
+cff6ec1c-c443-5a86-aef6-4e40dee286db,Security,Security,validation
+d544c82f-446e-52fa-9bb2-b17b9829e7f7,Security,Security,test
+92736407-a403-5a4f-9246-1563b5e56bfc,Security,Security,test
+4e95bf0e-9328-5ec9-b8c0-b9474f8b1115,Security,Security,test
+c697b66e-0a14-5d81-8047-3d82c518c2ab,Security,Security,test
+ae8eeda9-1ab9-54b6-9966-c2120e9aa02e,Security,Security,test
+4a5f8165-1580-536e-98c2-77b8ae69568e,Security,Security,test
+56ac1334-b873-5b36-a4c3-8d9e862db702,Security,Security,test
+2d7ce5ff-c7ec-5c2e-97ff-0bee69c8785f,Security,Security,test
+0ec127d7-dbaf-531c-924d-07444fa974fc,Security,Security,test
+408530ef-87b2-5954-b156-d6816e535914,Security,Security,test
+1746e47c-8e83-5f41-9a6e-5f37ab78f823,Security,Security,test
+360ea4f1-b3f3-5473-b145-0ce84e2d1c29,Security,Security,test
+83e39f93-77c8-55cf-a356-be93b197aea2,Security,Security,test
+d84b973b-e93f-5a6a-86ec-185ead0225f6,Security,Security,test
+58e422c5-e1e4-585b-9046-0ccc3790d16d,Security,Security,test
+131a2743-b626-5371-9af9-a6eb91aad570,Security,Security,test
+ad102e16-5b87-527d-9aa0-bace51f84179,Security,Security,test
+8801c289-a2b9-51ae-bcbc-94f0156bd8e0,Security,Security,test
+340feb5a-8a92-5fbb-8aa1-431d8855a2bf,Security,Security,test
+8d9d1565-2c40-5ea6-b563-77b0d8636c86,Security,Security,test
+97e51dbc-36ac-5464-888a-12187a00305e,Security,Security,test
+14b8f24c-0ba8-59c5-b737-173a3194a991,Security,Security,test
+853dcdd1-7acb-5f56-b734-8579e47e2c41,Security,Security,test
+a8cdf76a-6362-5839-acc6-34384d82d401,Security,Security,test
+2adc62e0-46d3-5f65-8067-80e3a6e25e73,Security,Security,test
+57b70abf-ae99-5201-9e51-74b498d41605,Security,Security,test
+16ed4d22-dfb8-52df-bdab-cc20af3b97b6,Security,Security,test
+e631d18c-c48e-5018-b201-e0367ca36463,Security,Security,test
+d85e2534-69da-5ace-ac90-964553287b52,Security,Security,test
+d47ff0b4-53f6-567d-9cf2-ddafdb428633,Security,Security,test
+755fe818-7414-55d2-b7f6-c23b3b36fc3f,Security,Security,test
+80443768-887d-5ee9-830d-b76f2174ab1f,Security,Security,test
+aad1d579-7ee3-557e-bb4b-2ca05085e507,Security,Security,test
+775036db-8052-5fd6-9f7b-6b5ef741f4a2,Security,Security,test
+5b81b3cf-e550-5649-8fd8-4c60a7241fa1,Security,Security,test
+b40ec59a-e0cd-535f-9022-3d7ea1f5eee2,Security,Security,test
+1c3a62dd-7c6c-57b8-b6d3-867a6f386e5b,Security,Security,test
+c3247926-b9c6-56ad-8ace-3d55386a2d00,Security,Security,test
+ea3a0cf0-5a58-5230-9fff-3a10270f4f34,Security,Security,test
+3966e98c-b163-54eb-84ae-d6634802578b,Security,Security,test
+1cd907a8-1a72-5eb3-b106-a2fb61a5872a,Security,Security,test
+3b697814-56b4-5add-a24b-8c48a9a39711,Security,Security,test
+2e2c1e54-35e3-5dc1-aa11-73a389593473,Security,Security,test
+39d16f01-0d38-5037-9ab0-b3c6e3f290b2,Security,Security,test
+fe812792-cc2a-57a8-aa3c-f1c1c2fa3c8c,Security,Security,test
+675a0912-ca03-5991-8d88-9c827393b26e,Security,Security,test
+5efd01f9-fc7c-5994-9637-4e901e8d7e40,Security,Security,test
+b72fa595-44f8-54fa-94ec-8e4ce182fc3e,Security,Security,test
+98c00728-0bd4-56fe-8df3-bba97fad3fd5,Security,Security,test
+57a08177-ab1a-5002-ac84-40646e5f2955,Security,Security,test
+914bb531-7f5b-5e6c-b1d1-a7e4e8896503,Security,Security,test
+5309d02a-557c-5000-9abe-b9b59e5a05da,Security,Security,test
+7efeefd9-d13b-57e4-955a-8770ef7e00ca,Security,Security,test
+6d355628-2bdb-59e7-8d50-39cd5eaf25fb,Security,Security,test
+7f6b74fe-5547-541b-af51-18373c885001,Security,Security,test
+38e14187-fbd4-5658-ac22-6c03b3e61272,Security,Security,test
+5f37270e-2a04-58b3-81d3-58b5f29c3f95,Security,Security,test
+9d6d6441-725b-5199-a302-1a549203afea,Security,Security,test
+db39428c-5ef7-5dc9-9466-c3b53ab410f1,Security,Security,test
+bdb3bd6f-b1ce-5640-9917-7fb84c5788b5,Security,Security,test
+d7f0e71f-ef4f-5d4f-86b5-fa0f56fb0de2,Security,Security,test
+4cdfb524-681b-5e97-9b4f-ca42ae74d875,Security,Security,test
