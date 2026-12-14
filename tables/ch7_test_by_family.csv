@@ -1,0 +1,9 @@
+role_family,Precision@10 BM25,Precision@10 Sentence-BERT,nDCG@10 BM25,nDCG@10 Sentence-BERT,CVs,jobs
+DevOps,0.765,0.781,0.77,0.788,63,1624
+Mobile,0.569,0.663,0.645,0.739,62,1042
+Frontend / JavaScript,0.681,0.695,0.696,0.7,63,3708
+QA,0.644,0.531,0.76,0.685,62,2823
+Security,0.615,0.634,0.61,0.646,62,151
+Backend,0.546,0.521,0.639,0.642,63,8547
+Data / ML,0.456,0.338,0.61,0.48,63,1242
+GameDev,0.594,0.468,0.611,0.48,62,169

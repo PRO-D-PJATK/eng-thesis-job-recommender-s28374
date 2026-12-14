@@ -1,0 +1,3 @@
+method,"label 2 (same keyword), %","label 1 (same family), %","label 0 (other family), %"
+BM25,60.9,10.3,28.8
+Sentence-BERT,57.9,12.1,30.0

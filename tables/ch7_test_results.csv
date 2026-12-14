@@ -1,0 +1,5 @@
+method,metric,mean,std,CI low,CI high
+BM25,Precision@10,0.609,0.318,0.581,0.635
+BM25,nDCG@10,0.668,0.295,0.642,0.693
+Sentence-BERT,Precision@10,0.579,0.342,0.549,0.608
+Sentence-BERT,nDCG@10,0.645,0.32,0.617,0.672
