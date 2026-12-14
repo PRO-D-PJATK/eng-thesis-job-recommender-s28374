@@ -1,0 +1,31 @@
+role_family,CV keyword,job keyword,seconds,words before,words after,length x,new job terms,check,similarity before,similarity after
+Backend,Ruby,Ruby,12.0,71,71,1.0,RoR,passed,0.74,0.733
+Backend,.NET,Java,11.4,115,114,0.99,,passed,0.826,0.824
+Backend,Python,Data Science,254.3,235,198,0.84,,passed,0.653,0.639
+Backend,Node.js,iOS,12.0,51,51,1.0,,passed,0.685,0.652
+Data / ML,SQL,SQL,11.5,61,69,1.13,,passed,0.77,0.787
+Data / ML,Data Analyst,SQL,14.7,114,126,1.11,,passed,0.75,0.762
+Data / ML,Data Science,Node.js,67.9,116,126,1.09,,passed,0.639,0.6
+Data / ML,Data Science,Data Science,9.8,268,269,1.0,,passed,0.737,0.772
+DevOps,DevOps,DevOps,11.4,130,131,1.01,,passed,0.739,0.764
+DevOps,DevOps,DevOps,19.9,188,204,1.09,,passed,0.787,0.825
+DevOps,DevOps,DevOps,11.9,222,224,1.01,,passed,0.73,0.717
+DevOps,DevOps,DevOps,12.6,181,200,1.1,,passed,0.72,0.734
+Frontend / JavaScript,JavaScript,JavaScript,19.4,59,62,1.05,,passed,0.633,0.621
+Frontend / JavaScript,JavaScript,JavaScript,23.7,228,235,1.03,,passed,0.842,0.842
+Frontend / JavaScript,JavaScript,JavaScript,78.1,80,87,1.09,,passed,0.78,0.78
+Frontend / JavaScript,JavaScript,JavaScript,126.5,27,40,1.48,Experience,passed,0.627,0.629
+GameDev,Unity,Unity,9.9,51,51,1.0,,passed,0.786,0.797
+GameDev,Unity,Unity,12.3,105,114,1.09,,passed,0.727,0.705
+GameDev,Unity,C++,73.5,29,29,1.0,,passed,0.747,0.761
+GameDev,Unity,Unity,11.0,89,112,1.26,,passed,0.629,0.728
+Mobile,iOS,Node.js,7.4,69,67,0.97,,passed,0.593,0.613
+Mobile,iOS,iOS,9.7,60,68,1.13,,passed,0.845,0.792
+Mobile,iOS,iOS,37.5,42,46,1.1,,passed,0.718,0.671
+Mobile,Android,Android,8.9,101,96,0.95,,passed,0.58,0.646
+QA,QA,QA Automation,14.7,55,62,1.13,,passed,0.747,0.793
+QA,QA Automation,QA,20.6,236,254,1.08,"DB, REST",passed,0.879,0.881
+QA,QA,QA,10.5,59,65,1.1,,passed,0.691,0.67
+Security,Security,Data Science,9.0,83,70,0.84,,passed,0.502,0.57
+Security,Security,Security,13.5,105,124,1.18,,passed,0.771,0.799
+Security,Security,Security,47.4,64,67,1.05,,passed,0.827,0.788

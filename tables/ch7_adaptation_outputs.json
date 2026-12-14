@@ -1,0 +1,182 @@
+{
+ "68d9972a-8bd0-5812-898f-2e8638dde3f3": {
+  "job_index": 18779,
+  "model": "gemini-3.6-flash",
+  "seconds": 12.0,
+  "adapted": "I have experience working as a Full Stack Developer at PicRacing, where I improved software functionality, updated the front-end, and migrated the codebase to newer technologies. Prior to that, I worked as a Ruby Developer at ZeroWaste (SoftServe), focused on Ruby/RoR development for an expenses calculator and setting up and maintaining CI/CD. Additionally, I have been working as a freelance Ruby/Python Developer, specializing in API integrations, data scraping, and data visualization."
+ },
+ "d2d97d0b-ed04-5ce9-ac16-6c3b1af5a591": {
+  "job_index": 15830,
+  "model": "gemini-3.6-flash",
+  "seconds": 11.4,
+  "adapted": "Project Role: Developer\nSummary:\n• Software Engineer with 3,5 years of development experience. The primary focus is on the Microsoft NET technology stack.\n• Major skills include C#, ASP.NET MVC, Web API, NET Core, SQL Server, Entity Framework Core, Unit and Integration testing.\n• Play a developer-lead role on a project. Participate in the full life cycle of tasks, starting with discussion of business logic and estimation, finishing with performing code reviews, implementation support, and demonstrating new features to the customer. Handle tasks of various difficulty levels. Write clean and understandable code.\n• Experience with interviewing and mentoring.\n• Hardworking, responsible, sociable person. Ready to learn something new and to take on more responsibility."
+ },
+ "eb0e089d-53c0-5974-9e81-e6b518352fb0": {
+  "job_index": 11408,
+  "model": "gemini-3.6-flash",
+  "seconds": 11.5,
+  "adapted": "More than 5 years of experience as a BI/SQL engineer in outstaff, outsource, and product companies, working with database management systems and ETL processes.\nSkills:\n- Data visualization BI platforms: Power BI, QlikView, SSRS, Tableau, QuickSight, Microstrategy, Fast Report\n- ETL tools: SSIS, Datastage\n- RDBMS: MS SQL [T-SQL], Redshift, Netezza, Firebird\n- Other: AWS cloud system services, ADO, TFS, Jira\nProactively Python learning, elementary skills, JS basic skills"
+ },
+ "cb38081b-0d26-5a2d-833b-66f75e9bde32": {
+  "job_index": 16903,
+  "model": "gemini-3.6-flash",
+  "seconds": 14.7,
+  "adapted": "- SQL Oracle certification.\n- SQL for Data Science from University of California (certificate of completion)\n- Analyzing and Visualizing Data with Microsoft Power BI (certificate).\n- Financial Accounting (F3) exemption\n- Developing SQL databases and writing applications to interface and integrate with SQL databases.\n- Building database prototypes to validate system requirements.\n- Maintaining ongoing data quality and overseeing database security.\n- Analyzing existing SQL queries for database performance tuning and query execution improvements.\n- Collaborating and liaising with programmers, engineers, and organizational leaders to identify opportunities for process improvements, recommend system modifications, and develop policies for data governance.\n- Analyzing data using statistical techniques and providing business intelligence reports.\n- Preparing data reports and dashboards in Power BI based on understanding provided data sources."
+ },
+ "1bf2be20-6bfa-5f10-9ae6-e090f87980c2": {
+  "job_index": 14161,
+  "model": "gemini-3.6-flash",
+  "seconds": 11.4,
+  "adapted": "- Currently working as a system architect on a big project, managing a team of 20 DevOps and participating in pre-sales activities.\n- Designed cloud architecture for several projects, including high load, fault tolerance, and high availability.\n- Migrated monolith application to microservices running in Kubernetes cluster.\n- Implemented Infrastructure as Code for several projects.\nAchievements:\n- Recruited a team of people who got significant results in the half year.\n- Saved ~$1M with an internal audit in the first half year on position.\nExperienced software engineer and public speaker with more than 14 years of working experience in IT-related projects and products from small startups to big enterprises. I know how to build star teams, increase hiring quality, and lower staff turnover to create a solid foundation for the company."
+ },
+ "6a35648d-b543-5973-8558-9c7efbf3b9f4": {
+  "job_index": 16284,
+  "model": "gemini-3.6-flash",
+  "seconds": 19.9,
+  "adapted": "Built monitoring stack for 1700+ EC2 instances in multiple accounts.\nSetup complete observability platform based on LGTM stack (Loki, Grafana, Tempo, Mimir);\nEstablished centralized logging aggregation system based on Grafana Loki.\nMigrated monitoring stack (prometheus + thanos + grafana) from manually configured AWS EC2 instances to fully automated setup in container hosting platforms like k8s (EKS) with GitOps (FluxCD for k8s resources + GitHub actions for Terraform).\nConfigured and owned PagerDuty as main incident management and alert notification system.\nExperience building and maintaining various CI/CD pipelines.\nDeveloped shared jenkins library to standardize CI/CD pipelines in microservice environment.\nCertified AWS Solution Architect (Associate) with 5+ years of experience as a DevOps and SRE engineer. I have solid experience working in highly distributed teams with lots of direct communication with customer. Mainly focused on observability, cloud (AWS), automation and building CI/CD pipelines.\n\nMaintained and developed AWS infra;\nSupport existing CI/CD systems by developing new and improving existing Jenkins pipelines (using both scripted and declarative pipelines);\nDeveloped Jenkins shared lib;\nMaintained container hosting platforms and Kubernetes clusters, both self-hosted (kops) and managed (EKS);\nOn-call production support;\nLots of experience with terraform and ansible;\nSupported and provisioned Linux envs (Ubuntu / Amazon Linux)\nRemote only.\nNo Windows-based stack."
+ },
+ "7fc2012d-31d5-5b8a-b529-68d0fc4c8a19": {
+  "job_index": 18205,
+  "model": "gemini-3.6-flash",
+  "seconds": 19.4,
+  "adapted": "Project experience outside of my main job includes web layout and development work with Deep Purple, Carlos Santana, Uriah Heep, Ian Gillan, Ken Hensley, Accept, etc.\nHTML5, Slim, Haml, CSS3, SASS, Flexbox, Bootstrap 3, Materialize, Animate.css, jQuery, JavaScript, AJAX, PHP(basic), Ruby on Rails (front), Git\nI want to further my career in JS and web layout.\nI don't want to stay still."
+ },
+ "b4a38e30-709b-58de-8944-4a59395a10ee": {
+  "job_index": 7008,
+  "model": "gemini-3.6-flash",
+  "seconds": 23.7,
+  "adapted": "Online shops front-end development, CMS creation, and admin-panel building. Willing to collaborate on finding the best solutions to benefit projects. Experienced with all aspects of online shops functionality: auth and refresh tokens, filters, cart, transferring code from client-side to server-side, and SSR. Succeeded in making all project code clean, reusable, and performative. Worked with Vue 2, Nuxt.js, TypeScript, and Axios. Developed admin panels using REST API, UI library ElementUI, Postman platform, and Swagger. Hands-on experience with SVG and animation. Additionally: eager to gain new knowledge, took part in React/Next project development, wrote nginx configuration, and deployed the project.\nLooking forward to an employer with whom I could build lasting relationship and grow as a specialist. Remote work only, moving from Russia to Thailand\n\nWorking with:\nJS, HTML, CSS/SCSS - over 2 years\nVue.js / Nuxt.js - over 1 year\nTypeScript - 0.5 year\n\nLast year I worked on front-end development of online shops and CMS for them with great success. Worked with: Vue 2/3, TS/JS, Axios, CSS/SCSS, HTML. Also Nuxt.js, modern development tools like Git (all commands, Conventional Commits), Bootstrap, linters, Webpack/Gulp, Postman/Swagger\n\nAbout my spare time: I like studying english, taking pictures and creating music. Want to travel more\nInterested in project architecture, modules and functionality from the scratch, clean and perfomative code. Enjoy creating custom libraries, want to learn to write unit-tests (lack experience in that field). Also like working with visual, animations"
+ },
+ "218f6a03-89d1-5ddb-b194-3c377e826736": {
+  "job_index": 6644,
+  "model": "gemini-3.6-flash",
+  "seconds": 9.9,
+  "adapted": "• Unity Engine;\n• C# programming;\n• OOP principles;\n• Git;\n• Unity UI, TextMeshPro, Unity Animation, Unity Particle system;\n• Assets integration;\n• Graphics preparation and optimization;\n\n• Advanced Photoshop, Figma, Miro;\n\nAble to study unknown areas independently, search for the necessary information and solve problems. Analytical and organizational skills."
+ },
+ "bae14931-082c-582b-b464-24d8da144475": {
+  "job_index": 5151,
+  "model": "gemini-3.6-flash",
+  "seconds": 12.3,
+  "adapted": "I worked with various projects including mobile and XR development.\n\nBrief summary:\n- Experience developing for Android, iOS, Oculus, Microsoft Hololens, Vuforia, etc.\n- Good knowledge of OOP principles, SOLID, and game programming design patterns\n- Large experience of refactoring code\n- Experience working with UI/UX\n- Work experience with Unity physics, animation, navigation, and sound system\n- Self-motivated and always open to learning something new\n- Base knowledge of shaders and VFX\n- Experience with external Unity plugins integration (Firebase, AR Foundation, etc.)\n\nXR:\nUnity3D, Vuforia, WebGL, Photon Cloud, Mixed Reality Toolkit\n\nDevices:\niOS, Android, Oculus, Hololens, Google Cardboard, Pico, HTC\n\nTools:\nAsana, Jira, Trello, Git, BitBucket, Android Studio, Microsoft Visual Studio, SourceTree"
+ },
+ "bddfdfbe-2a01-5dc3-967e-029db80a9264": {
+  "job_index": 13973,
+  "model": "gemini-3.6-flash",
+  "seconds": 7.4,
+  "adapted": "I have worked in a startup called \"IPOFIT\", where I developed a mobile application for IPO analytics. While building the application, I integrated a payments module, developed the main views of the app, and added charts to present financial data using SwiftUI.\n\nApart from work experience, I completed three pet projects where I used technologies and frameworks that I could not use while working in a startup."
+ },
+ "883dc1e3-a56d-5ee2-9d6e-e4e3f1f668cf": {
+  "job_index": 14945,
+  "model": "gemini-3.6-flash",
+  "seconds": 9.7,
+  "adapted": "I helped to build and lead an iOS development team, designing and building scalable multi-module applications from scratch. I constructed applications and shipped them to stores, continuously integrating into repositories and delivering builds for testing and releasing groups. I also have mentoring experience for over 50 students. I have +5 years of experience developing apps for Apple platforms (iOS, iPadOS, watchOS, macOS, tvOS) in the Swift programming language."
+ },
+ "d6f8c34c-80de-59af-8918-e6a404594192": {
+  "job_index": 5812,
+  "model": "gemini-3.6-flash",
+  "seconds": 14.7,
+  "adapted": "Current project: under NDA\nRole: Middle QA Engineer\nExperience as Manual QA: 2 years more\nExperience as Python AQA: 3 months\nI performed manual testing and all QA activities, providing guidance and mentoring to newcomers.\nI have worked with different Operating Systems and network devices.\nI have training experience for newcomers, preparing how-to guides and training video sessions related to the project."
+ },
+ "e3d2ed82-407f-5762-9896-3ef9f87b9124": {
+  "job_index": 12091,
+  "model": "gemini-3.6-flash",
+  "seconds": 20.6,
+  "adapted": "- Participated in 20+ projects (web, mobile, IoT, AR, machine learning), working with a wide variety of technologies and different people\n- Created a set of load/performance tests that allowed identifying and fixing instant server downtime during peak hours\n- Covered functionality with automated API tests which allowed optimizing time distribution of the QA team, focusing on currently in-development features and increasing general product quality\n- Effectively managing QA team\n• Full spectrum of QA activities from manual functional testing and test documentation to organizing QA processes from scratch, driving QA processes, tech leading and mentoring the QA team.\n\n• Experience in:\n- Manual functional web and mobile testing of 10+ products of different size and purpose (including projects based on machine learning and usage of a varied number of tools and instruments)\n- Manual REST API testing\n- Creating and support of automated API tests (Python/pytest, Postman/JS)\n- Load/performance testing (Jmeter/JS)\n- Data-based testing with DB and SQL (Valentina studio/MySQL)\n- Test documentation (working with requirements, checklists, test cases, creating different reports, guidelines and instructions)\n- Additional tools and instruments (git, cli, docker, android studio, xcode)\n- Managing QA team (5-10 members)\n- Communication with clients and stakeholders, presenting technical decisions/advices\n\n• Upper Intermediate English.\n\n• High attention to details, strong analytical skills and high level of empathy.\n• Preferring complex projects required good technical background\n• Looking for challenges and new technologies to learn\n• Ability to professional growing\n• No gambling.\n• No overtimes\n• Agile working hours is a must"
+ },
+ "16ed4d22-dfb8-52df-bdab-cc20af3b97b6": {
+  "job_index": 8327,
+  "model": "gemini-3.6-flash",
+  "seconds": 9.0,
+  "adapted": "I participated with a team as a speaker at the All-Ukrainian scientific conference, presenting a report on information security. In my free time, I engage in CTF challenges on TryHackMe & HackTheBox, having registered for the online CTF \"HTB University CTF 2022\". I have no formal work experience in the specialty yet, but I continuously develop in penetration testing, learn new tools, and regularly complete CTFs on TryHackMe and HackTheBox."
+ },
+ "0ec127d7-dbaf-531c-924d-07444fa974fc": {
+  "job_index": 16233,
+  "model": "gemini-3.6-flash",
+  "seconds": 13.5,
+  "adapted": "- Implementing cyber and information security projects across the country and abroad for global companies.\n- Designing technical information security architecture and infrastructures, including firewalls, load balancers, Proxies, WAF, IPS, and DDOS protection.\n- Maintenance of security services and infrastructure, including implementing, installing, upgrading, migrating, and troubleshooting network and security systems and solutions.\n- Vendor management and close work with key security technologies: F5, Cisco, Palo-Alto, Juniper, Microsoft, Checkpoint, Fortigate, Radware (LinkProof, Alteon, Appwall, DefensePRO), HP, Dell.\n- Implementing new network and security projects, processes, and policies.\n- Implementing security systems and solutions including routing protocols, FW, WAF, LB, anti DDOS, and IPS.\n- Deploying VMware based solutions.\n- Writing HLD / LLD technical design documents.\n- Writing automation scripts for network security systems."
+ },
+ "7bdb8ef5-8343-5dc0-916c-e4862c1533e5": {
+  "job_index": 19119,
+  "model": "gemini-3.6-flash",
+  "seconds": 254.3,
+  "adapted": "Developed scientific work in Python to complete the final task for a Master Degree course. Utilized Python to generate clear graphs for scientific papers and technical reports. Built an online market application using Python and the Flask framework, featuring user registration, shopping bucket management to discard or confirm bought items, and an sqlite3 database. Developed console applications including a Tic-Tac-Toe game and a Morse code decoder and encoder. Created GUI applications including an app that adds a watermark to an image, a program that defines user typing speed, a breakout game, and a picture gallery. Learned Django development using a Packt book, building the application step-by-step.\n\nFrequently developed Python scripts in GoogleColab and Spyder using Pandas, NumPy, and Matplotlib libraries, applying Data Science skills to practical cases. During the past month, utilized Matplotlib, Pandas, and NumPy for data visualization from result files, generating 2D subplots and 3D graphs to present results for reports during university studies and a future scientific paper.\n\nI'd not want to work on the project without a mentor and helping, to work on a probationary period without salary.\nAlso, I don't want to work as a team where no one is friendly and open."
+ },
+ "6ea1c8da-c47c-522f-9608-a7bca4346a72": {
+  "job_index": 18416,
+  "model": "gemini-3.6-flash",
+  "seconds": 12.0,
+  "adapted": "Backend development for mobile application software solutions\nOctober 2020 - Present: Backend developer KIT GLOBAL LLC\n\n2016-2020: Project42 Clouds.com (franchisee 1C)\nDepartment head (August 2018 - April 2020)\nSales Manager (March 2016 - August 2018)\n\n2010-2016: not IT companies\nInterested to work as a backend developer and grow as a professional"
+ },
+ "f760b6d0-8bea-557a-bd01-edb7091c9941": {
+  "job_index": 391,
+  "model": "gemini-3.6-flash",
+  "seconds": 67.9,
+  "adapted": "3-rd place at IASA Data Science Champ\nPet Projects:\n1. C++ neural network library. Built from scratch featuring matrix operations parallelization.\n2. Satellite Images Segmentation. Researched and applied semi-, self-, and supervised techniques to the forest segmentation task.\n3. Mushroom classification app. Built an application using self-supervised learning + finetuning.\n4. Inpainting project. Built a solution based solely on linear algebra.\n5. L4Logic. Built a Python GUI program to design and test circuits of logic elements.\n\nWork Experience:\n1. Eleks. Completed an internship in Data Science Office.\n2. AB Office. Developed C# library to sign electronic cheques used in PRRO. Still in support.\n\nSeek for:\n1. Possibilities to help people employing my knowledge.\n2. Further improvement of my skills in data science or computer vision area."
+ },
+ "1d6029e7-c416-550b-affe-0fa3ffc9642a": {
+  "job_index": 9488,
+  "model": "gemini-3.6-flash",
+  "seconds": 9.8,
+  "adapted": "Data Analyst|Data Scientist\nOLX Group\nAug 2021 - Present · 1 yr 7 mos\nKyiv City, Ukraine\n- Developing, implementing, and supporting machine learning models for text similarity detection\n- Executing A/B testing to support data-driven decision-making\n- Researching user segmentation models to analyze user behavior\n- Building ETL data processing pipelines and analyzing datasets from external sources\n- Performing competitive analysis to provide strategic insights\nSkills: Python (Programming Language) · Analytical Skills · Data Science · PostgreSQL · MySQL · R (Programming Language) · Amazon Redshift · Jira · Gitlab · Tableau\n-------------------------------------------------\nBusiness Consultant\nMcKinsey & Company\nOct 2021 - Dec 2021 · 3 mos\n- Conducting market research on metal mining companies in Kazakhstan\n- Analyzing historical data to generate metal price forecasts\n- Analyzing negative factors, production processes, and market dynamics\n- Formulating short-term and long-term initiatives to increase company revenue\nSkills: Consulting · Price Forecasting · Business Strategy · Strategic Planning\n---------------------------------------------\nMachine Learning Researcher\nComputing Center of the Academy of Sciences\nAug 2020 - Jul 2021 · 1 yr\n- Developing and training machine learning models for extracting information and characters from texts\n- Developing ML project \"External Plagiarism Detection\", detecting statistical anomalies and activities exceeding deviation thresholds using TfidfVectorizer and cos similarity\n- Participating in the development of the Service for Recognizing Tabular Data Based on Open-source OCR Tools, leveraging OpenCV and Tesseract to recognize images and text within images\nSkills: Python (Programming Language) · Machine Learning · Data Science · Databases · Science · Research and Development (R&D) · Data Analysis · Research · Natural Language Processing (NLP) · Applied Machine"
+ },
+ "16a7098d-dd5e-5dec-8dc4-ac7a66d9ac65": {
+  "job_index": 3595,
+  "model": "gemini-3.6-flash",
+  "seconds": 11.9,
+  "adapted": "Forum group Ukraine LLC - Tech Lead of IT department\n2014–present time\n• Provisioning and managing Linux-based physical and virtual servers.\n• Managing VMware virtualized server infrastructure.\n• Building and managing containers, deploying Docker images for microservices, optimizing speed, increasing scalability, and improving developer workflow.\n• Deploying cloud AWS infrastructure from scratch using Terraform.\n• Communicating and assisting with software and hardware vendors.\n• Performing backup and restore procedures through Veeam Backup & Replication.\n• Handling infrastructure migrations.\n\nFore Soft LLC – DevOps Engineer - [LINK]\nDecember 2019 – November 2020\n• Deploying Azure infrastructure from scratch.\n• Testing of company services.\n• Providing ongoing support.\n• Performing migrations.\n\nFMG Property Management LLC - System administrator\n2013–2014\n• Provisioning, upgrading, and troubleshooting across different Linux platforms.\n• Supporting all internal services for the company life cycle.\n• Implementing VoIP telephone systems with Asterisk from scratch.\n• Implementing email servers and spam protection mechanisms from scratch.\n\nTerra-center LLC – System administrator\n2006–2013\n• Installing and configuring new servers based on Linux and Windows.\n• Supporting all internal services for the company life cycle.\n• Implementing a VoIP telephony system with Asterisk from scratch.\n• Implementing a mail server and spam protection system from scratch.\n• Installing cash systems and equipment.\n• Installing and configuring network equipment, including Mikrotik, Ubiquiti, Asus, LinkSys, Cisco SB and others."
+ },
+ "61ae3b57-82e4-5361-b8ef-1d9ce6e254c6": {
+  "job_index": 5810,
+  "model": "gemini-3.6-flash",
+  "seconds": 12.6,
+  "adapted": "CCNA, CCNA Voice, Scrum Core Full\nI am a highly motivated DevOps engineer with 10+ years of experience in the field. I started my journey long ago from end-user support and later transitioned to VoIP/Linux Administrator (Asterisk PBX). Used to have CCNA and CCNA Voice. Currently working as a DevOps engineer, experienced in designing reliable, scalable software solutions for enterprise environments with the implementation of DevOps techniques and setups. Have experience with AWS and GCP. Currently working as a DevOps engineer.\n\nAutomation of existing enterprise software solutions\nImplementation of DevOps procedures and setups\nDevelopment of configuration management scripts (Ansible)\nKnowledge of programming concepts and architectural patterns\nKnowledge in Java Web programming (Spring framework)\nInstallation, configuration and maintenance of RDBMS (MySQL, Postgres) and NoSQL (Mongo, Redis, etcd) solutions\nImplementation of CI/CD processes and pipelines (Gitlab-ci)\nImplementation and setup of monitoring solutions (Zabbix, Prometheus, Grafana)\nLinux Administration\nScripting (Python, Bash)\nInfrastructure as Code (Terraform)\nNetworking concepts\nBuild tools (maven, gradle)\nContainers and container orchestration (Docker, Kubernetes)\nI expect to be hired in a company where soft skills are more preferred over hard skills. Because, I think as long as you have desire and responsibility achieving new technology is a matter of time."
+ },
+ "faeadefe-c4c2-57d8-97f2-98e1c3c2ce52": {
+  "job_index": 1982,
+  "model": "gemini-3.6-flash",
+  "seconds": 78.1,
+  "adapted": "I am a Front End Developer with approximately 5 years of experience developing the UI part of mobile and web applications. I have worked with modern UI frameworks and tools such as VueJS, Sass, Bootstrap 4, and Wordpress, as well as design tools including Photoshop, Sketch, and Figma. I have good communication skills, so I can successfully work in a team as well as individually. My desire to learn and develop professional skills makes me a purposeful and hardworking developer, able to cope with different complex tasks."
+ },
+ "14739e6a-c22e-588d-856e-f8a4cd80b40b": {
+  "job_index": 1830,
+  "model": "gemini-3.6-flash",
+  "seconds": 126.5,
+  "adapted": "Work Experience and Projects:\nComing soon...\n\nSkills:\nHTML5, CSS3, JavaScript, jQuery, SASS, Bootstrap, responsive design and adaptive techniques, pixel perfect implementation, cross-browser development, Photoshop, Corel.\n\nSummary:\nLooking to join a friendly family where I can work, learn, live, and travel."
+ },
+ "52ad5bab-683e-537c-8075-cc1fa7cccac2": {
+  "job_index": 16726,
+  "model": "gemini-3.6-flash",
+  "seconds": 73.5,
+  "adapted": "Self-motivated game developer with experience in game development, creating 2D and 3D projects for mobile, web and PC. Skilled in designing, developing and implementing game mechanics and level design."
+ },
+ "c57df2a0-efb8-531d-af26-c48399327e4f": {
+  "job_index": 6644,
+  "model": "gemini-3.6-flash",
+  "seconds": 11.0,
+  "adapted": "Received second place at the Unity hackathon.\nSignificantly optimized loading speed and performance when developing mobile applications across most projects, improving player experience and increasing retention rates.\nMaintained support tools by expanding the AssetBundles Browser, accelerating asset and build pipeline rebuilds for several platforms with one click, with the ability to ignore platform-specific lines of code.\n- 12+ finished cross-platform projects on Android, iOS and WebGL;\n- Full game development cycle, transforming design ideas into functional games;\n- CI/CD, Bamboo, Bitbucket, Jira, etc.;\n- Code review to write clean, high-quality code and maintain the existing codebase;\n- Participation in a collaborative RnD team;\nDelivered projects with original ideas and unique game mechanics."
+ },
+ "7b3818c7-a1bf-5c70-8665-8575bea8b912": {
+  "job_index": 5311,
+  "model": "gemini-3.6-flash",
+  "seconds": 37.5,
+  "adapted": "[Dec. 2021 – Current]: Currently working on a project related to Quality Of Life applications. My main responsibilities include:\n- designing and developing new application modules;\n- supporting and maintaining existing modules;\n- application code refactoring;\n- migration from Objective-C to Swift;\n- building new applications."
+ },
+ "ca286ba5-f65f-5845-a0fc-0405c0107e99": {
+  "job_index": 167,
+  "model": "gemini-3.6-flash",
+  "seconds": 8.9,
+  "adapted": "Second place in the Samsung Electronics competition between 100+ teams. Description:\nIn a team of 3, created an app for preparing school-leavers for exams as the final project when graduating from the 8 month Internship.\n\nInternship in Samsung Electronics:\nWorked on an educational app in a team of 3, winning 2d place in the contest between 120+ teams. Technologies used in project:\nMVP, Java, SQL, Multithreading, Material Design.\n\nPet project (initial development stage):\nAn app for coin collectors with recognizing coins by AI. Technologies used in project:\nKotlin, MVVM, Coroutines, Room, Android Jetpack, Material Design, Firebase."
+ },
+ "857a38cd-4e4e-5965-ac4d-95fc461277e6": {
+  "job_index": 11051,
+  "model": "gemini-3.6-flash",
+  "seconds": 10.5,
+  "adapted": "During software testing course at Sigma Software Company:\n• Web testing for desktop website (ad-hoc, black box)\n• Creating test documentation: test cases\n• Creating test documentation: checklists\n• Reporting issues using bug tracking system - Trello\n• Basic knowledge of API testing\n• Basic knowledge of SQL\nGraduated from the Sigma Software course of QA and acquired basic knowledge about the theory of testing."
+ },
+ "80443768-887d-5ee9-830d-b76f2174ab1f": {
+  "job_index": 11902,
+  "model": "gemini-3.6-flash",
+  "seconds": 47.4,
+  "adapted": "I have a strong drive to learn and gain practical experience in the field of cybersecurity, and I am prepared to collaborate with a team to help protect your networks and systems from attackers. I believe that I can make a real impact and significant contribution to your company. Additionally, I possess the ability to analyze large amounts of information and make quick decisions in critical situations."
+ }
+}
